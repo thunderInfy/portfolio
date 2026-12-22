@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 112">
+  <rect width="160" height="112" rx="6" fill="#f3f5fa"/>
+  <rect x="10" y="12" width="104" height="68" rx="5" fill="#19263c"/>
+  <circle cx="19" cy="21" r="2" fill="#ff8978"/>
+  <circle cx="26" cy="21" r="2" fill="#ffc34e"/>
+  <circle cx="33" cy="21" r="2" fill="#53daba"/>
+  <g fill="none" stroke-linecap="round" stroke-width="2">
+    <path d="M19 33l4 4-4 4m9-4h52" stroke="#77cfef"/>
+    <path d="M20 49h17m6 0h9m6 0h28M20 57h22m5 0h9" stroke="#95a7c2"/>
+  </g>
+  <rect x="51" y="43" width="99" height="59" rx="5" fill="white" stroke="#d3d9e5"/>
+  <g font-family="Helvetica, sans-serif" font-weight="bold" font-size="9">
+    <text x="59" y="56" fill="#512552"># session-42</text>
+    <text x="59" y="73" fill="#293549" font-weight="normal">Run the tests?</text>
+    <rect x="59" y="80" width="40" height="15" rx="3" fill="#08795f"/>
+    <text x="64" y="91" fill="white">Run all</text>
+    <text x="109" y="91" fill="#596577">Skip</text>
+  </g>
+  <path d="M52 62h97" stroke="#e0e5ed"/>
+</svg>
