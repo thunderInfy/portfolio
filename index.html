@@ -111,30 +111,20 @@
           <section class="work" id="research">
             <h2>Independent Research</h2>
             <article id="ai-scientists">
-              <img src="images/research-agents.svg" width="160" height="112" alt="Agents run experiments in parallel and submit results for review">
-              <div>
-                <h3>AI scientists that run and review experiments</h3>
-                <p>I built a workspace where AI agents divide up research questions, write code, and review each
-                  other's experiments. Each agent gets a separate copy of the code, so multiple agents can
-                  test different ideas at the same time.</p>
-                <p>In the first ten days, the agents ran over 800 sessions. I merged 425 contributions
-                  after they passed automated checks.</p>
-                <a href="https://arxiv.org/abs/2612.27144" target="_blank" rel="noopener">Paper on verifying numerical methods</a>
-                &middot;
-                <a href="https://github.com/gimli-org/pyGIMLi/pull/986" target="_blank" rel="noopener">Proposed pyGIMLi fix</a>
-              </div>
-            </article>
-            <article id="physics-verifier">
               <img src="images/mercury-orbit.svg" width="160" height="112" alt="Two predictions for Mercury's position along its orbit">
               <div>
-                <h3>Testing theories of gravity with Mercury's orbit</h3>
-                <p>I'm building a physics verifier that tests a theory's predictions against measurements.
-                  It uses interval arithmetic to track uncertainty and produces an independently checkable
-                  certificate for each rejection. I use Lean to verify key steps.</p>
-                <p>I tested two gravity laws against ten days of orbital data for Mercury from NASA's Jet Propulsion
-                  Laboratory. Under the test's assumptions, the verifier ruled out a 1/r<sup>2.1</sup> force law.
-                  Newton's 1/r<sup>2</sup> law passed.</p>
-                <a href="https://github.com/thunderInfy/verifier-physics" target="_blank" rel="noopener">Physics verifier on GitHub</a>
+                <h3>AI Agents for Scientific Discovery</h3>
+                <p>I built a workspace where AI agents run experiments in parallel and review each other's work.
+                  In the first ten days, they ran over 800 sessions. I merged 425 contributions after they
+                  passed automated checks.</p>
+                <p id="physics-verifier">How can we check the conclusions these agents reach?
+                  My <a href="https://github.com/thunderInfy/verifier-physics" target="_blank" rel="noopener">physics verifier</a>
+                  uses interval arithmetic and Lean to check whether a theory's predictions fit the data.
+                  Using ten days of Mercury's orbital data from NASA's Jet Propulsion Laboratory, it ruled out
+                  a 1/r<sup>2.1</sup> force law under the test's assumptions. Newton's 1/r<sup>2</sup> law passed.</p>
+                <p>I also wrote a <a href="https://arxiv.org/abs/2612.27144" target="_blank" rel="noopener">paper on verifying numerical methods</a>
+                  and <a href="https://github.com/gimli-org/pyGIMLi/pull/986" target="_blank" rel="noopener">proposed a fix for pyGIMLi</a>
+                  after finding a timing error in its Runge&ndash;Kutta solver.</p>
               </div>
             </article>
             <article id="robotic-manipulation">
