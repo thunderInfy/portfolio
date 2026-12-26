@@ -122,8 +122,11 @@
                   uses interval arithmetic and Lean to check whether a theory's predictions fit the data.
                   Using ten days of Mercury's orbital data from NASA's Jet Propulsion Laboratory, it ruled out
                   a 1/r<sup>2.1</sup> force law under the test's assumptions. Newton's 1/r<sup>2</sup> law passed.</p>
-                <p>I also wrote a <a href="https://arxiv.org/abs/2612.27144" target="_blank" rel="noopener">paper on verifying numerical methods</a>
-                  and <a href="https://github.com/gimli-org/pyGIMLi/pull/986" target="_blank" rel="noopener">proposed a fix for pyGIMLi</a>
+                <p>I wrote a <a href="https://arxiv.org/abs/2612.27144" target="_blank" rel="noopener">paper on verifying numerical methods</a>
+                  and found bugs in two scientific computing libraries. The PyClaw team merged
+                  <a href="https://github.com/clawpack/pyclaw/pull/796" target="_blank" rel="noopener">my fix for the Python Superbee limiter</a>.
+                  In the 1D advection test I added, the Python and Fortran solvers now agree exactly.
+                  I also <a href="https://github.com/gimli-org/pyGIMLi/pull/986" target="_blank" rel="noopener">proposed a fix for pyGIMLi</a>
                   after finding a timing error in its Runge&ndash;Kutta solver.</p>
               </div>
             </article>
